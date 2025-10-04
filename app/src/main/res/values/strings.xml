@@ -1,0 +1,7 @@
+<resources>
+    <string name="BUTTON3">Activity</string>
+    <string name="button_1">BUTTON 1</string>
+    <string name="click_next">click next</string>
+    <string name="button_2">BUTTON 2</string>
+    <string name="button_3">BUTTON 3</string>
+</resources>
